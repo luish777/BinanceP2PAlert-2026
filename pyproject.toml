@@ -1,0 +1,31 @@
+[project]
+name = "binance-p2p-alert"
+version = "1.0.0"
+description = "Alertas de precios Binance P2P USDT/HNL para Honduras"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flet>=0.25.0",
+    "requests",
+]
+
+[tool.flet]
+org = "com.p2palert"
+product = "Binance P2P Alert"
+company = "P2P Alert"
+copyright = "Copyright (c) 2026"
+
+[tool.flet.app]
+path = "."
+
+[tool.flet.android]
+permissions = [
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.WAKE_LOCK",
+]
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
+"android.permission.POST_NOTIFICATIONS" = true
+"android.permission.WAKE_LOCK" = true
